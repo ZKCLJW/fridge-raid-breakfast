@@ -5,7 +5,7 @@ program that writes the recipe to `/output/entry.txt`.
 
 ## The recipe
 
-A 10-minute egg and Greek yogurt power scramble: 3 eggs, yogurt, spinach and cheese — about 34 g of protein for roughly $2.10 of basic fridge staples, one pan, no shopping trip. Full ingredients, amounts, timed steps and the protein breakdown are in the entry text itself.
+A 10-minute egg and Greek yogurt power scramble: 3 eggs, yogurt, spinach and cheese — about 34 g of protein for roughly $2.10 of basic fridge staples, one pan, no shopping trip. Full ingredients, amounts, timed steps and the protein breakdown are in the entry text itself. The yogurt does double duty: half goes into the eggs to keep them soft, and the rest becomes the cool base the scramble is served over.
 
 ## Run it
 

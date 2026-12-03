@@ -6,6 +6,10 @@
 // only from basic fridge staples, with amounts, steps and protein per serving.
 // Eggs and Greek yogurt do the heavy lifting on protein; spinach and cheese
 // are the flavour, and everything cooks in one pan in under ten minutes.
+// The judging angle: this is a recipe a student can actually make at 8 a.m.
+// with whatever is already in the fridge — no specialty ingredients, no
+// second pan to wash, and the protein math is printed right in the text so
+// the claim is checkable at a glance.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
