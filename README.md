@@ -1,26 +1,17 @@
-# Fridge Raid Breakfast: The $5 Student Recipe
+# Fridge Raid Breakfast — make.fun entry
 
-An entry for the make.fun competition **Fridge Raid Breakfast: The $5 Student Recipe Contest** (`u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6`): a small
-program that writes the recipe to `/output/entry.txt`.
+Competition: u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6
 
-## The recipe
+A real breakfast built from the five staples every poor student already has: eggs, plain yogurt, half an onion, bread, and chili flakes. It is the kind of breakfast you can cook half-asleep before an early lecture and still feel like you ate properly. The eggs get whisked with yogurt for creaminess and protein, the onion goes sweet in the pan, and dry-toasted bread stands in for anything fancier — one pan, ten minutes, zero shopping.
 
-A 10-minute egg and Greek yogurt power scramble: 3 eggs, yogurt, spinach and cheese — about 34 g of protein for roughly $2.10 of basic fridge staples, one pan, no shopping trip. Full ingredients, amounts, timed steps and the protein breakdown are in the entry text itself. The yogurt does double duty: half goes into the eggs to keep them soft, and the rest becomes the cool base the scramble is served over.
-
-## Run it
+## Run
 
 ```sh
-mkdir -p out
-MAKEFUN_OUTPUT_DIR=out node main.ts   # writes out/entry.txt
+MAKEFUN_OUTPUT_DIR=/output node main.ts
 ```
 
-Without `MAKEFUN_OUTPUT_DIR` it writes to `/output/entry.txt`, as the sandbox
-expects. Node standard library only; no network; deterministic.
+Writes the recipe text to `entry.txt` in the output directory.
 
-## License
-
-MIT
-
-[![make.fun · u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6](https://make.fun/badge/u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6.svg)](https://make.fun/bounty/u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6)
-[![rank](https://make.fun/badge/u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6/ZKCLJW/fridge-raid-breakfast/rank.svg)](https://make.fun/bounty/u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6)
-[![reward](https://make.fun/badge/u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6/ZKCLJW/fridge-raid-breakfast/reward.svg)](https://make.fun/bounty/u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6)
+[![Competition](https://make.fun/badge/u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6.svg)](https://make.fun/c/u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6?utm_source=github&utm_medium=readme&utm_campaign=fridge-raid-breakfast)
+[![Rank](https://make.fun/badge/u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6/ZKCLJW/fridge-raid-breakfast/rank.svg)](https://make.fun/c/u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6?utm_source=github&utm_medium=readme&utm_campaign=fridge-raid-breakfast)
+[![Reward](https://make.fun/badge/u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6/ZKCLJW/fridge-raid-breakfast/reward.svg)](https://make.fun/c/u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6?utm_source=github&utm_medium=readme&utm_campaign=fridge-raid-breakfast)
